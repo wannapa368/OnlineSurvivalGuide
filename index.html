@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>คู่มือเอาตัวรอดบนโลกออนไลน์</title>
+    <style>
+        :root {
+            --primary: #3a6ea5;
+            --secondary: #e9eff5;
+            --bg: #ffffff;
+            --text: #222;
+        }
+
+        body {
+            font-family: "Inter", "Roboto", sans-serif;
+            background: var(--secondary);
+            margin: 0;
+            color: var(--text);
+            line-height: 1.7; /* เว้นวรรคบรรทัดมากขึ้น อ่านง่ายขึ้น */
+            font-size: 16px;  /* ขนาดตัวอักษรเหมาะสม */
+        }
+
+        /* Navbar */
+        nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background: var(--primary);
+            padding: 14px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: white;
+            z-index: 1000;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 15px;
+        }
+
+        header {
+            padding: 120px 20px 40px;
+            text-align: center;
+        }
+
+        section {
+            max-width: 850px;
+            background: var(--bg);
+            margin: 20px auto;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+
+        h1, h2, h3 {
+            color: var(--primary);
+            margin-top: 0;
+        }
+
+        .card-img {
+            width: 100%;
+            border-radius: 10px;
+            margin-bottom: 15px;
+        }
+
+        /* Table */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        td {
+            padding: 10px;
+            border-bottom: 1px solid #ddd;
+        }
+
+        /* Back to Top */
+        #backToTop {
+            position: fixed;
+            bottom: 25px;
+            right: 25px;
+            padding: 10px 14px;
+            background: var(--primary);
+            color: white;
+            border-radius: 50%;
+            cursor: pointer;
+            display: none;
+            box-shadow: 0 3px 6px rgba(0,0,0,0.2);
+        }
+
+        iframe {
+            border-radius: 12px;
+            width: 100%;
+            height: 1100px;
+        }
+    </style>
+</head>
+<body>
+
+<nav>
+<div style="margin:auto; text-align:center; width:100%;">
+<strong>Online Safety</strong>
+<div style="margin-top:8px;">
+<a href="#why">เหตุผล</a>
+<a href="#situations">สถานการณ์</a>
+<a href="#help">ช่วยเหลือ</a>
+<a href="#form">แบบสอบถาม</a>
+</div>
+</div>
+</nav>
+
+<header>
+    <h1>⭐ คู่มือเอาตัวรอดบนโลกออนไลน์</h1>
+    <p>ความปลอดภัยดิจิทัลที่ทุกคนควรรู้!!!</p>
+</header>
+
+<section id="why">
+    <img class="card-img" src="https://sustainability.ais.co.th/storage/update/news/2024/09/20240909-advanc-3-01.jpg" alt="online safety">
+    <h2>ทำไมต้องรู้เท่าทันโลกออนไลน์?</h2>
+    <p>
+        โลกออนไลน์เต็มไปด้วยข้อมูลและผู้คนมากมาย การรู้เท่าทันจะช่วยลดความเสี่ยงในการถูกหลอก การรั่วไหลของข้อมูล และทำให้ใช้งานอินเทอร์เน็ตได้อย่างปลอดภัยมากขึ้น
+    </p>
+</section>
+
+<section id="situations">
+    <h2>5 สถานการณ์ออนไลน์ที่ควรรู้วิธีเอาตัวรอด</h2>
+
+    <h3>🔒 1. การป้องกันข้อมูลส่วนตัวรั่วไหล</h3>
+    <img class="card-img" src="https://www.scb.co.th/getmedia/fe53f7f2-997c-4142-a135-1673e205f52a/92866_1589363891529.jpg" />
+    <ul>
+        <li>ตั้งรหัสผ่านที่ปลอดภัย</li>
+        <li>หลีกเลี่ยงลิงก์น่าสงสัย</li>
+        <li>เปิดยืนยันตัวตนสองขั้นตอน (2FA)</li>
+    </ul>
+
+    <h3>🚫 2. บัญชีปลอม / มิจฉาชีพออนไลน์</h3>
+    <img class="card-img" src="https://www.tcc.or.th/wp-content/uploads/2025/08/%E0%B9%80%E0%B8%95%E0%B8%B7%E0%B8%AD%E0%B8%99%E0%B8%A0%E0%B8%B1%E0%B8%A2-2025-08-26T115753.656-1200x675.png" />
+    <ul>
+        <li>ตรวจสอบโปรไฟล์ก่อนเชื่อถือ</li>
+        <li>อย่าให้ข้อมูลส่วนตัวหรือโอนเงิน</li>
+        <li>รายงานเมื่อพบความผิดปกติ</li>
+    </ul>
+
+    <h3>💬 3. การถูกกลั่นแกล้งออนไลน์</h3>
+    <img class="card-img" src="https://themomentum.co/wp-content/uploads/2019/12/Bully-bWeb-1280x720.png" />
+    <ul>
+        <li>อย่าตอบโต้ด้วยอารมณ์</li>
+        <li>เก็บหลักฐาน เช่น แชตหรือโพสต์</li>
+        <li>บล็อกและรายงานผู้กระทำ</li>
+    </ul>
+
+    <h3>⚠️ 4. ข่าวปลอม (Fake News)</h3>
+    <img class="card-img" src="https://themomentum.co/wp-content/uploads/2019/08/TheMo-Fakenewscenter-Web.png" />
+    <ul>
+        <li>ตรวจสอบแหล่งที่มาก่อนแชร์</li>
+        <li>เปรียบเทียบข้อมูลจากหลายสำนัก</li>
+        <li>ระวังพาดหัวเกินจริง</li>
+    </ul>
+
+    <h3>🛒 5. การซื้อของออนไลน์อย่างปลอดภัย</h3>
+    <img class="card-img" src="https://www.yuvabadhanafoundation.org/wp-content/uploads/2022/05/%E0%B8%8B%E0%B8%B7%E0%B9%89%E0%B8%AD%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%AD%E0%B8%AD%E0%B8%99%E0%B9%84%E0%B8%A5%E0%B8%99%E0%B9%8C-01.png" />
+    <ul>
+        <li>เลือกร้านที่มีรีวิวจริง</li>
+        <li>หลีกเลี่ยงราคาถูกผิดปกติ</li>
+        <li>เลือกแบบเก็บเงินปลายทาง</li>
+    </ul>
+</section>
+
+<section id="help">
+    <h2>ช่องทางช่วยเหลือ</h2>
+    <table>
+        <tr><td>ถูกหลอกออนไลน์</td><td>1441</td></tr>
+        <tr><td>สายด่วนไซเบอร์ไทย</td><td>1212</td></tr>
+        <tr><td>แจ้งความออนไลน์</td><td>thaipoliceonline.com</td></tr>
+        <tr><td>ปรึกษาปัญหาออนไลน์</td><td>1323</td></tr>
+    </table>
+</section>
+
+<section id="form">
+    <h2>แบบสอบถามความรู้ความเข้าใจเกี่ยวกับการเอาตัวรอดบนโลกออนไลน์</h2>
+
+    <!-- ปุ่มกดเพื่อไปยัง Google Form ชิดซ้าย -->
+    <a href="https://forms.gle/LRsYfL1xaGi1JsEC6" target="_blank" style="margin: 20px 0; display: inline-block;">
+      <button style="padding: 12px 24px; background-color: #4285F4; color: white; border: none; border-radius: 5px; cursor: pointer; font-size: 16px;">
+        กรอกแบบฟอร์มที่นี่
+      </button>
+    </a>
+</section>
+
+
+<section>
+    <h2>ผู้จัดทำ</h2>
+    <p>
+        ชื่อ–สกุล : นางสาววรินทร์ธร ทรัพย์บุษกลกุล<br>
+        ชั้น : มัธยมศึกษาปีที่ 6<br>
+        เลขที่ : 34<br>
+        รหัสนักเรียน : 2568-05-34<br>
+        ภาคเรียนที่ : 2568
+    </p>
+</section>
+
+
+<div id="backToTop" onclick="window.scrollTo({top:0, behavior:'smooth'})">▲</div>
+
+<script>
+    window.addEventListener('scroll', () => {
+        document.getElementById('backToTop').style.display = window.scrollY > 400 ? 'block' : 'none';
+    });
+</script>
+
+<footer style="text-align: center; color: #888888; font-size: 14px; margin: 40px 0;">
+    © นางสาววรินทร์ธร ทรัพย์บุษกลกุล มัธยมศึกษาปีที่ 6 ปีการศึกษา 2568 โรงเรียนวัดไร่ขิงวิทยา<br>
+    เว็บไซต์นี้เป็นส่วนหนึ่งของรายวิชา ว30287 วิทยาการคำนวณ 6 <br>
+    ครูผู้สอน นายประพันธ์ จาวสุวรรณวงษ์
+</footer>
+
+
+</body>
+</html>
